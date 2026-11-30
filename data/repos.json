@@ -2,7 +2,7 @@
   "site": {
     "github": ""
   },
-  "updated": "2026-11-23T05:42:57.391Z",
+  "updated": "2026-11-30T05:51:06.849Z",
   "repos": [
     {
       "date": "2026-10-19",
@@ -10,8 +10,8 @@
       "url": "https://github.com/sindresorhus/awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "language": null,
-      "stars": 541211,
-      "forks": 38610,
+      "stars": 545069,
+      "forks": 38766,
       "license": "CC0-1.0",
       "topics": [
         "awesome",
@@ -31,8 +31,8 @@
       "url": "https://github.com/excalidraw/excalidraw",
       "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
       "language": "TypeScript",
-      "stars": 136151,
-      "forks": 16256,
+      "stars": 136568,
+      "forks": 16367,
       "license": "MIT",
       "topics": [
         "canvas",
@@ -52,10 +52,10 @@
       "date": "2026-10-21",
       "repo": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
-      "stars": 187898,
-      "forks": 19147,
+      "stars": 188568,
+      "forks": 19290,
       "license": "MIT",
       "topics": [
         "deepseek",
@@ -84,8 +84,8 @@
       "url": "https://github.com/astral-sh/uv",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "language": "Rust",
-      "stars": 92640,
-      "forks": 3930,
+      "stars": 92767,
+      "forks": 4006,
       "license": "Apache-2.0",
       "topics": [
         "packaging",
@@ -104,8 +104,8 @@
       "url": "https://github.com/tldraw/tldraw",
       "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
       "language": "TypeScript",
-      "stars": 51534,
-      "forks": 3615,
+      "stars": 51669,
+      "forks": 3619,
       "license": null,
       "topics": [
         "canvas",
@@ -132,8 +132,8 @@
       "url": "https://github.com/BurntSushi/ripgrep",
       "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
       "language": "Rust",
-      "stars": 70166,
-      "forks": 3531,
+      "stars": 70569,
+      "forks": 3486,
       "license": "Unlicense",
       "topics": [
         "cli",
@@ -158,8 +158,8 @@
       "url": "https://github.com/localsend/localsend",
       "description": "An open-source cross-platform alternative to AirDrop",
       "language": "Dart",
-      "stars": 100327,
-      "forks": 5762,
+      "stars": 101520,
+      "forks": 5883,
       "license": "Apache-2.0",
       "topics": [
         "dart",
@@ -178,8 +178,8 @@
       "url": "https://github.com/jesseduffield/lazygit",
       "description": "simple terminal UI for git commands",
       "language": "Go",
-      "stars": 84017,
-      "forks": 3213,
+      "stars": 84206,
+      "forks": 3230,
       "license": "MIT",
       "topics": [
         "cli",
